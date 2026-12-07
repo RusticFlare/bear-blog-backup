@@ -83,10 +83,13 @@ header {
     margin-bottom: 40px;
     padding-bottom: 20px;
     border-bottom: 3px dotted var(--heading-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 nav a {
-    margin-right: 8px;
+    margin-left: 8px;
 }
 
 button {
@@ -132,6 +135,10 @@ footer {
     border-top: 3px dotted var(--heading-color);
     padding: 25px 0;
     text-align: center;
+}
+
+.title {
+    border-bottom: none;
 }
 
 .title:hover {
