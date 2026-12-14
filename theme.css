@@ -1,4 +1,4 @@
-@import url(https://fonts.bunny.net/css?family=rosario:300,300i,400,400i,500,500i,600,600i,700,700i|sansita:400,400i,700,700i,800,800i,900,900i|sansita-swashed:300,400,500,600,700,800,900);
+@import url('https://fonts.bunny.net/css2?family=Rosario:ital,wght@0,300..700;1,300..700&family=Sansita+Swashed:wght@300..900&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
 
 :root {
     --width: 720px;
@@ -89,7 +89,7 @@ header {
 }
 
 nav a {
-    margin-left: 8px;
+    margin-left: 6px;
 }
 
 button {
@@ -177,7 +177,6 @@ ul.blog-posts li {
 
 i time {
     font-family: monospace;
-    font-style: normal;
     opacity: 0.7;
 }
 
